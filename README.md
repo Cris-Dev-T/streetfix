@@ -62,7 +62,7 @@ src/
 
 ### 1. Clonar e instalar dependencias
 ```bash
-git clone https://github.com
+git clone https://github.com/Cris-Dev-T/streetfix.git
 cd streetfix
 pnpm install
 ```
