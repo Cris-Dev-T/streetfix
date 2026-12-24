@@ -88,6 +88,7 @@ export default function ReportScreen() {
                     Se guardará con tu ubicación GPS actual
                 </Text>
 
+
                 <ImagePickerBox imageUri={imageUri} onImageSelected={setImageUri} />
 
                 <Text className="text-base font-semibold text-gray-700 mb-2">Título</Text>
